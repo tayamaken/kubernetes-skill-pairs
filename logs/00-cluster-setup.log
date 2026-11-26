@@ -1,0 +1,28 @@
+python : Creating cluster "de-hw5" ...
+строка:2 знак:1
++ python scripts/setup.py *> logs/00-cluster-setup.log
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Creating cluster "de-hw5" ...:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+ • Ensuring node image (kindest/node:v1.35.0) 🖼️  ...
+ ✓ Ensuring node image (kindest/node:v1.35.0) 🖼️
+ • Preparing nodes 📦   ...
+ ✓ Preparing nodes 📦 
+ • Writing configuration 📜  ...
+ ✓ Writing configuration 📜
+ • Starting control-plane 🕹️  ...
+ ✓ Starting control-plane 🕹️
+ • Installing CNI 🔌  ...
+ ✓ Installing CNI 🔌
+ • Installing StorageClass 💾  ...
+ ✓ Installing StorageClass 💾
+ • Waiting ≤ 3m0s for control-plane = Ready ⏳  ...
+ ✓ Waiting ≤ 3m0s for control-plane = Ready ⏳
+ • Ready after 15s 💚
+Set kubectl context to "kind-de-hw5"
+You can now use your cluster with:
+
+kubectl cluster-info --context kind-de-hw5 --kubeconfig 'D:\ITMO\DataEng\kubernetes-skill-pairs\.runtime\kubeconfig'
+
+Not sure what to do next? 😅  Check out https://kind.sigs.k8s.io/docs/user/quick-start/

@@ -1,0 +1,66 @@
+{
+  "apiVersion": "batch/v1",
+  "kind": "Job",
+  "metadata": {
+    "name": "pairs-profile-3",
+    "namespace": "de-hw5"
+  },
+  "spec": {
+    "backoffLimit": 0,
+    "activeDeadlineSeconds": 600,
+    "template": {
+      "spec": {
+        "restartPolicy": "Never",
+        "automountServiceAccountToken": false,
+        "containers": [
+          {
+            "name": "pairs",
+            "image": "de-hw5-pairs:1",
+            "imagePullPolicy": "Never",
+            "args": [
+              "local"
+            ],
+            "resources": {
+              "requests": {
+                "cpu": "100m",
+                "memory": "32Mi"
+              },
+              "limits": {
+                "cpu": "1",
+                "memory": "256Mi"
+              }
+            },
+            "volumeMounts": [
+              {
+                "name": "dataset",
+                "mountPath": "/datasets",
+                "readOnly": true
+              },
+              {
+                "name": "json",
+                "mountPath": "/json-input",
+                "readOnly": true
+              }
+            ]
+          }
+        ],
+        "volumes": [
+          {
+            "name": "dataset",
+            "hostPath": {
+              "path": "/datasets",
+              "type": "Directory"
+            }
+          },
+          {
+            "name": "json",
+            "hostPath": {
+              "path": "/json-input",
+              "type": "Directory"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

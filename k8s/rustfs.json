@@ -1,0 +1,219 @@
+{
+  "apiVersion": "apps/v1",
+  "kind": "StatefulSet",
+  "metadata": {
+    "name": "rustfs",
+    "namespace": "de-hw5"
+  },
+  "spec": {
+    "serviceName": "rustfs",
+    "replicas": 1,
+    "selector": {
+      "matchLabels": {
+        "app": "rustfs"
+      }
+    },
+    "template": {
+      "metadata": {
+        "labels": {
+          "app": "rustfs"
+        }
+      },
+      "spec": {
+        "securityContext": {
+          "runAsUser": 10001,
+          "runAsGroup": 10001,
+          "fsGroup": 10001
+        },
+        "automountServiceAccountToken": false,
+        "containers": [
+          {
+            "name": "rustfs",
+            "image": "rustfs/rustfs:1.0.0-rc.5",
+            "imagePullPolicy": "IfNotPresent",
+            "env": [
+              {
+                "name": "RUSTFS_VOLUMES",
+                "value": "/data/disk{1...6}"
+              },
+              {
+                "name": "RUSTFS_CONSOLE_ENABLE",
+                "value": "false"
+              },
+              {
+                "name": "RUSTFS_ADDRESS",
+                "value": "0.0.0.0:9000"
+              },
+              {
+                "name": "RUSTFS_OBS_LOG_DIRECTORY",
+                "value": "/tmp/logs"
+              },
+              {
+                "name": "RUSTFS_ACCESS_KEY",
+                "valueFrom": {
+                  "secretKeyRef": {
+                    "name": "s3-credentials",
+                    "key": "AWS_ACCESS_KEY_ID"
+                  }
+                }
+              },
+              {
+                "name": "RUSTFS_SECRET_KEY",
+                "valueFrom": {
+                  "secretKeyRef": {
+                    "name": "s3-credentials",
+                    "key": "AWS_SECRET_ACCESS_KEY"
+                  }
+                }
+              },
+              {
+                "name": "RUSTFS_UNSAFE_BYPASS_DISK_CHECK",
+                "value": "true"
+              }
+            ],
+            "ports": [
+              {
+                "containerPort": 9000
+              }
+            ],
+            "resources": {
+              "requests": {
+                "cpu": "100m",
+                "memory": "128Mi"
+              },
+              "limits": {
+                "cpu": "1",
+                "memory": "512Mi"
+              }
+            },
+            "readinessProbe": {
+              "tcpSocket": {
+                "port": 9000
+              },
+              "initialDelaySeconds": 10,
+              "periodSeconds": 5
+            },
+            "volumeMounts": [
+              {
+                "name": "disk1",
+                "mountPath": "/data/disk1"
+              },
+              {
+                "name": "disk2",
+                "mountPath": "/data/disk2"
+              },
+              {
+                "name": "disk3",
+                "mountPath": "/data/disk3"
+              },
+              {
+                "name": "disk4",
+                "mountPath": "/data/disk4"
+              },
+              {
+                "name": "disk5",
+                "mountPath": "/data/disk5"
+              },
+              {
+                "name": "disk6",
+                "mountPath": "/data/disk6"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "volumeClaimTemplates": [
+      {
+        "metadata": {
+          "name": "disk1"
+        },
+        "spec": {
+          "accessModes": [
+            "ReadWriteOnce"
+          ],
+          "resources": {
+            "requests": {
+              "storage": "1Gi"
+            }
+          }
+        }
+      },
+      {
+        "metadata": {
+          "name": "disk2"
+        },
+        "spec": {
+          "accessModes": [
+            "ReadWriteOnce"
+          ],
+          "resources": {
+            "requests": {
+              "storage": "1Gi"
+            }
+          }
+        }
+      },
+      {
+        "metadata": {
+          "name": "disk3"
+        },
+        "spec": {
+          "accessModes": [
+            "ReadWriteOnce"
+          ],
+          "resources": {
+            "requests": {
+              "storage": "1Gi"
+            }
+          }
+        }
+      },
+      {
+        "metadata": {
+          "name": "disk4"
+        },
+        "spec": {
+          "accessModes": [
+            "ReadWriteOnce"
+          ],
+          "resources": {
+            "requests": {
+              "storage": "1Gi"
+            }
+          }
+        }
+      },
+      {
+        "metadata": {
+          "name": "disk5"
+        },
+        "spec": {
+          "accessModes": [
+            "ReadWriteOnce"
+          ],
+          "resources": {
+            "requests": {
+              "storage": "1Gi"
+            }
+          }
+        }
+      },
+      {
+        "metadata": {
+          "name": "disk6"
+        },
+        "spec": {
+          "accessModes": [
+            "ReadWriteOnce"
+          ],
+          "resources": {
+            "requests": {
+              "storage": "1Gi"
+            }
+          }
+        }
+      }
+    ]
+  }
+}

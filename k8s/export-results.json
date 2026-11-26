@@ -1,0 +1,51 @@
+{
+  "apiVersion": "v1",
+  "kind": "Pod",
+  "metadata": {
+    "name": "export-results",
+    "namespace": "de-hw5"
+  },
+  "spec": {
+    "restartPolicy": "Never",
+    "automountServiceAccountToken": false,
+    "containers": [
+      {
+        "name": "pairs",
+        "image": "de-hw5-pairs:1",
+        "imagePullPolicy": "Never",
+        "resources": {
+          "requests": {
+            "cpu": "100m",
+            "memory": "32Mi"
+          },
+          "limits": {
+            "cpu": "1",
+            "memory": "192Mi"
+          }
+        },
+        "envFrom": [
+          {
+            "secretRef": {
+              "name": "s3-credentials"
+            }
+          }
+        ],
+        "env": [
+          {
+            "name": "S3_ENDPOINT",
+            "value": "http://rustfs:9000"
+          },
+          {
+            "name": "AWS_DEFAULT_REGION",
+            "value": "us-east-1"
+          }
+        ],
+        "command": [
+          "sh",
+          "-c",
+          "python src/pipeline.py export --output /tmp/results && sleep 600"
+        ]
+      }
+    ]
+  }
+}

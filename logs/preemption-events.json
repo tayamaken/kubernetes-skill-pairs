@@ -1,0 +1,558 @@
+{
+  "apiVersion": "v1",
+  "items": [
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-26T16:28:30Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "kind": "Pod",
+        "name": "cpu-high",
+        "namespace": "hw5-scheduling",
+        "resourceVersion": "1012",
+        "uid": "6bd798bb-8740-478f-b850-9de8c5cf976d"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-26T16:28:30Z",
+      "message": "0/1 nodes are available: 1 Insufficient cpu.",
+      "metadata": {
+        "creationTimestamp": "2026-11-26T16:28:30Z",
+        "name": "cpu-high.18eba531f1e70d0d",
+        "namespace": "hw5-scheduling",
+        "resourceVersion": "1013",
+        "uid": "2b2eca01-0c0c-416e-b20c-41b5c41c0eba"
+      },
+      "reason": "FailedScheduling",
+      "reportingComponent": "default-scheduler",
+      "reportingInstance": "",
+      "source": {
+        "component": "default-scheduler"
+      },
+      "type": "Warning"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-26T16:28:32Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "kind": "Pod",
+        "name": "cpu-high",
+        "namespace": "hw5-scheduling",
+        "resourceVersion": "1014",
+        "uid": "6bd798bb-8740-478f-b850-9de8c5cf976d"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-26T16:28:32Z",
+      "message": "Successfully assigned hw5-scheduling/cpu-high to de-hw5-control-plane",
+      "metadata": {
+        "creationTimestamp": "2026-11-26T16:28:32Z",
+        "name": "cpu-high.18eba532824cf7ee",
+        "namespace": "hw5-scheduling",
+        "resourceVersion": "1025",
+        "uid": "b4a2d3c1-dac5-4e5f-a4b4-5dc31bad383e"
+      },
+      "reason": "Scheduled",
+      "reportingComponent": "default-scheduler",
+      "reportingInstance": "",
+      "source": {
+        "component": "default-scheduler"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-26T16:28:33Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{wait}",
+        "kind": "Pod",
+        "name": "cpu-high",
+        "namespace": "hw5-scheduling",
+        "resourceVersion": "1024",
+        "uid": "6bd798bb-8740-478f-b850-9de8c5cf976d"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-26T16:28:33Z",
+      "message": "Container image \"de-hw5-pairs:1\" already present on machine and can be accessed by the pod",
+      "metadata": {
+        "creationTimestamp": "2026-11-26T16:28:33Z",
+        "name": "cpu-high.18eba5329a744837",
+        "namespace": "hw5-scheduling",
+        "resourceVersion": "1031",
+        "uid": "c5e416cd-5f21-48ac-9e2b-c219e075d841"
+      },
+      "reason": "Pulled",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "de-hw5-control-plane",
+      "source": {
+        "component": "kubelet",
+        "host": "de-hw5-control-plane"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-26T16:28:33Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{wait}",
+        "kind": "Pod",
+        "name": "cpu-high",
+        "namespace": "hw5-scheduling",
+        "resourceVersion": "1024",
+        "uid": "6bd798bb-8740-478f-b850-9de8c5cf976d"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-26T16:28:33Z",
+      "message": "Container created",
+      "metadata": {
+        "creationTimestamp": "2026-11-26T16:28:33Z",
+        "name": "cpu-high.18eba5329eb2c465",
+        "namespace": "hw5-scheduling",
+        "resourceVersion": "1032",
+        "uid": "81e1427e-a8f6-4646-811c-9d5c522bee5a"
+      },
+      "reason": "Created",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "de-hw5-control-plane",
+      "source": {
+        "component": "kubelet",
+        "host": "de-hw5-control-plane"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-26T16:28:33Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{wait}",
+        "kind": "Pod",
+        "name": "cpu-high",
+        "namespace": "hw5-scheduling",
+        "resourceVersion": "1024",
+        "uid": "6bd798bb-8740-478f-b850-9de8c5cf976d"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-26T16:28:33Z",
+      "message": "Container started",
+      "metadata": {
+        "creationTimestamp": "2026-11-26T16:28:33Z",
+        "name": "cpu-high.18eba532adaee45f",
+        "namespace": "hw5-scheduling",
+        "resourceVersion": "1033",
+        "uid": "679db291-28d8-4e7b-b7ed-6ac58f0f5f24"
+      },
+      "reason": "Started",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "de-hw5-control-plane",
+      "source": {
+        "component": "kubelet",
+        "host": "de-hw5-control-plane"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-26T16:27:54Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "kind": "Pod",
+        "name": "cpu-low",
+        "namespace": "hw5-scheduling",
+        "resourceVersion": "940",
+        "uid": "3359f0db-0603-4852-a4e3-983b0879b0b8"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-26T16:27:54Z",
+      "message": "Successfully assigned hw5-scheduling/cpu-low to de-hw5-control-plane",
+      "metadata": {
+        "creationTimestamp": "2026-11-26T16:27:54Z",
+        "name": "cpu-low.18eba5297f2a9850",
+        "namespace": "hw5-scheduling",
+        "resourceVersion": "942",
+        "uid": "24306cd3-74e2-4068-9467-ba730e019436"
+      },
+      "reason": "Scheduled",
+      "reportingComponent": "default-scheduler",
+      "reportingInstance": "",
+      "source": {
+        "component": "default-scheduler"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-26T16:27:54Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{wait}",
+        "kind": "Pod",
+        "name": "cpu-low",
+        "namespace": "hw5-scheduling",
+        "resourceVersion": "941",
+        "uid": "3359f0db-0603-4852-a4e3-983b0879b0b8"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-26T16:27:54Z",
+      "message": "Container image \"de-hw5-pairs:1\" already present on machine and can be accessed by the pod",
+      "metadata": {
+        "creationTimestamp": "2026-11-26T16:27:54Z",
+        "name": "cpu-low.18eba529a5dea80b",
+        "namespace": "hw5-scheduling",
+        "resourceVersion": "945",
+        "uid": "a7b2a596-8392-4c3d-94fa-de1954c31440"
+      },
+      "reason": "Pulled",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "de-hw5-control-plane",
+      "source": {
+        "component": "kubelet",
+        "host": "de-hw5-control-plane"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-26T16:27:54Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{wait}",
+        "kind": "Pod",
+        "name": "cpu-low",
+        "namespace": "hw5-scheduling",
+        "resourceVersion": "941",
+        "uid": "3359f0db-0603-4852-a4e3-983b0879b0b8"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-26T16:27:54Z",
+      "message": "Container created",
+      "metadata": {
+        "creationTimestamp": "2026-11-26T16:27:54Z",
+        "name": "cpu-low.18eba529ad3171bd",
+        "namespace": "hw5-scheduling",
+        "resourceVersion": "946",
+        "uid": "686d592d-c499-4760-be02-02a12e35aed5"
+      },
+      "reason": "Created",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "de-hw5-control-plane",
+      "source": {
+        "component": "kubelet",
+        "host": "de-hw5-control-plane"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-26T16:27:55Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{wait}",
+        "kind": "Pod",
+        "name": "cpu-low",
+        "namespace": "hw5-scheduling",
+        "resourceVersion": "941",
+        "uid": "3359f0db-0603-4852-a4e3-983b0879b0b8"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-26T16:27:55Z",
+      "message": "Container started",
+      "metadata": {
+        "creationTimestamp": "2026-11-26T16:27:55Z",
+        "name": "cpu-low.18eba529c054cf27",
+        "namespace": "hw5-scheduling",
+        "resourceVersion": "947",
+        "uid": "bedcf6d3-5214-409b-90ee-0452555cc687"
+      },
+      "reason": "Started",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "de-hw5-control-plane",
+      "source": {
+        "component": "kubelet",
+        "host": "de-hw5-control-plane"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-26T16:28:19Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{wait}",
+        "kind": "Pod",
+        "name": "cpu-low",
+        "namespace": "hw5-scheduling",
+        "resourceVersion": "941",
+        "uid": "3359f0db-0603-4852-a4e3-983b0879b0b8"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-26T16:28:19Z",
+      "message": "Stopping container wait",
+      "metadata": {
+        "creationTimestamp": "2026-11-26T16:28:19Z",
+        "name": "cpu-low.18eba52f7b2efe1b",
+        "namespace": "hw5-scheduling",
+        "resourceVersion": "980",
+        "uid": "6b69d0e4-d91f-4cf6-9dc4-e089164f0895"
+      },
+      "reason": "Killing",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "de-hw5-control-plane",
+      "source": {
+        "component": "kubelet",
+        "host": "de-hw5-control-plane"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-26T16:28:26Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "kind": "Pod",
+        "name": "cpu-low",
+        "namespace": "hw5-scheduling",
+        "resourceVersion": "995",
+        "uid": "d0059c95-10a8-416d-b698-df95a2d0f620"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-26T16:28:26Z",
+      "message": "Successfully assigned hw5-scheduling/cpu-low to de-hw5-control-plane",
+      "metadata": {
+        "creationTimestamp": "2026-11-26T16:28:26Z",
+        "name": "cpu-low.18eba531003981f2",
+        "namespace": "hw5-scheduling",
+        "resourceVersion": "997",
+        "uid": "adb71a94-4a6b-4171-ab56-f1c83db40a22"
+      },
+      "reason": "Scheduled",
+      "reportingComponent": "default-scheduler",
+      "reportingInstance": "",
+      "source": {
+        "component": "default-scheduler"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-26T16:28:26Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{wait}",
+        "kind": "Pod",
+        "name": "cpu-low",
+        "namespace": "hw5-scheduling",
+        "resourceVersion": "996",
+        "uid": "d0059c95-10a8-416d-b698-df95a2d0f620"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-26T16:28:26Z",
+      "message": "Container image \"de-hw5-pairs:1\" already present on machine and can be accessed by the pod",
+      "metadata": {
+        "creationTimestamp": "2026-11-26T16:28:26Z",
+        "name": "cpu-low.18eba53117353a0c",
+        "namespace": "hw5-scheduling",
+        "resourceVersion": "999",
+        "uid": "9086f3b8-fdce-4053-8bb5-85935eee0959"
+      },
+      "reason": "Pulled",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "de-hw5-control-plane",
+      "source": {
+        "component": "kubelet",
+        "host": "de-hw5-control-plane"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-26T16:28:26Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{wait}",
+        "kind": "Pod",
+        "name": "cpu-low",
+        "namespace": "hw5-scheduling",
+        "resourceVersion": "996",
+        "uid": "d0059c95-10a8-416d-b698-df95a2d0f620"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-26T16:28:26Z",
+      "message": "Container created",
+      "metadata": {
+        "creationTimestamp": "2026-11-26T16:28:26Z",
+        "name": "cpu-low.18eba5311c7fdc25",
+        "namespace": "hw5-scheduling",
+        "resourceVersion": "1001",
+        "uid": "1f462563-3da2-44c2-81cc-e9af271aeb26"
+      },
+      "reason": "Created",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "de-hw5-control-plane",
+      "source": {
+        "component": "kubelet",
+        "host": "de-hw5-control-plane"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-26T16:28:26Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{wait}",
+        "kind": "Pod",
+        "name": "cpu-low",
+        "namespace": "hw5-scheduling",
+        "resourceVersion": "996",
+        "uid": "d0059c95-10a8-416d-b698-df95a2d0f620"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-26T16:28:26Z",
+      "message": "Container started",
+      "metadata": {
+        "creationTimestamp": "2026-11-26T16:28:26Z",
+        "name": "cpu-low.18eba531264b7588",
+        "namespace": "hw5-scheduling",
+        "resourceVersion": "1002",
+        "uid": "d0c536dd-13a0-4185-b22e-b8b5c139568f"
+      },
+      "reason": "Started",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "de-hw5-control-plane",
+      "source": {
+        "component": "kubelet",
+        "host": "de-hw5-control-plane"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-26T16:28:30Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{wait}",
+        "kind": "Pod",
+        "name": "cpu-low",
+        "namespace": "hw5-scheduling",
+        "resourceVersion": "996",
+        "uid": "d0059c95-10a8-416d-b698-df95a2d0f620"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-26T16:28:30Z",
+      "message": "Stopping container wait",
+      "metadata": {
+        "creationTimestamp": "2026-11-26T16:28:30Z",
+        "name": "cpu-low.18eba531f7467c40",
+        "namespace": "hw5-scheduling",
+        "resourceVersion": "1017",
+        "uid": "615f3190-21ae-4733-9b57-1a43d8c3e649"
+      },
+      "reason": "Killing",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "de-hw5-control-plane",
+      "source": {
+        "component": "kubelet",
+        "host": "de-hw5-control-plane"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-26T16:28:30Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "kind": "Pod",
+        "name": "cpu-low",
+        "namespace": "hw5-scheduling",
+        "resourceVersion": "1004",
+        "uid": "d0059c95-10a8-416d-b698-df95a2d0f620"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-26T16:28:30Z",
+      "message": "Preempted by pod 6bd798bb-8740-478f-b850-9de8c5cf976d on node de-hw5-control-plane",
+      "metadata": {
+        "creationTimestamp": "2026-11-26T16:28:30Z",
+        "name": "cpu-low.18eba531f79c4893",
+        "namespace": "hw5-scheduling",
+        "resourceVersion": "1018",
+        "uid": "998b6e9c-91c0-4c8c-8de9-10338162b7bf"
+      },
+      "reason": "Preempted",
+      "reportingComponent": "default-scheduler",
+      "reportingInstance": "",
+      "source": {
+        "component": "default-scheduler"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-26T16:28:28Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "kind": "Pod",
+        "name": "cpu-waiting",
+        "namespace": "hw5-scheduling",
+        "resourceVersion": "1005",
+        "uid": "2c39d7fc-ea6d-4940-afa3-061605433eb2"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-26T16:28:28Z",
+      "message": "0/1 nodes are available: 1 Insufficient cpu. no new claims to deallocate, preemption: 0/1 nodes are available: 1 No preemption victims found for incoming pod.",
+      "metadata": {
+        "creationTimestamp": "2026-11-26T16:28:28Z",
+        "name": "cpu-waiting.18eba5317dcc3d0e",
+        "namespace": "hw5-scheduling",
+        "resourceVersion": "1006",
+        "uid": "7c71546d-c4a3-4ee4-abd3-a93fb1fbc3ea"
+      },
+      "reason": "FailedScheduling",
+      "reportingComponent": "default-scheduler",
+      "reportingInstance": "",
+      "source": {
+        "component": "default-scheduler"
+      },
+      "type": "Warning"
+    }
+  ],
+  "kind": "List",
+  "metadata": {
+    "resourceVersion": ""
+  }
+}

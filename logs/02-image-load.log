@@ -1,0 +1,10 @@
+.tools/kind.exe : Image: "de-hw5-pairs:1" with ID "sha256:41d891b1d653cfd035cc1489ec1a565fa672a089c629afc244f2b560cb507
+da7" not yet present on node "de-hw5-control-plane", loading...
+строка:2 знак:61
++ ... es -o wide; .tools/kind.exe load docker-image de-hw5-pairs:1 rustfs/r ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Image: "de-hw5-...ne", loading...:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Image: "rustfs/rustfs:1.0.0-rc.5" with ID "sha256:debc4e967ec160aefc73dea789ef08011b62151d7035742148ec98150eb845fb" not
+ yet present on node "de-hw5-control-plane", loading...

@@ -1,0 +1,50 @@
+{
+  "profile_runs": [
+    {
+      "mode": "local",
+      "rows": 6907,
+      "rows_with_skills": 4731,
+      "elapsed_seconds": 2.869586379999987,
+      "all_pairs_match_hw3": true,
+      "top10_match_hw3": true,
+      "unique_pairs": 20635,
+      "baseline_unique_pairs": 20635,
+      "peak_rss_bytes": 31322112,
+      "memory_peak": 22265856,
+      "memory_current": 17117184,
+      "memory_max": 268435456
+    },
+    {
+      "mode": "local",
+      "rows": 6907,
+      "rows_with_skills": 4731,
+      "elapsed_seconds": 2.2409798220000994,
+      "all_pairs_match_hw3": true,
+      "top10_match_hw3": true,
+      "unique_pairs": 20635,
+      "baseline_unique_pairs": 20635,
+      "peak_rss_bytes": 31334400,
+      "memory_peak": 21893120,
+      "memory_current": 16662528,
+      "memory_max": 268435456
+    },
+    {
+      "mode": "local",
+      "rows": 6907,
+      "rows_with_skills": 4731,
+      "elapsed_seconds": 1.5625228750000133,
+      "all_pairs_match_hw3": true,
+      "top10_match_hw3": true,
+      "unique_pairs": 20635,
+      "baseline_unique_pairs": 20635,
+      "peak_rss_bytes": 31227904,
+      "memory_peak": 21913600,
+      "memory_current": 16764928,
+      "memory_max": 268435456
+    }
+  ],
+  "measured_peak_bytes": 22265856,
+  "headroom": 1.25,
+  "rounding_mib": 16,
+  "selected_limit_mib": 32
+}

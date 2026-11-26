@@ -1,0 +1,68 @@
+SAVED skill_pairs.csv
+ARTIFACT top10.csv
+skill_1,skill_2,vacancy_count
+java,spring framework,1966
+java,postgresql,1627
+postgresql,spring framework,1113
+java,sql,1078
+git,java,961
+java,spring boot,947
+java,kafka,884
+docker,java,642
+hibernate orm,java,637
+git,spring framework,636
+
+ARTIFACT verification.json
+{
+  "rows": 6907,
+  "workers": [
+    {
+      "index": 0,
+      "rows": 1727,
+      "rows_with_skills": 1166,
+      "elapsed_seconds": 0.4576529810001375,
+      "peak_rss_bytes": 81379328,
+      "memory_peak": 77385728,
+      "memory_current": 56332288,
+      "memory_max": 201326592
+    },
+    {
+      "index": 1,
+      "rows": 1727,
+      "rows_with_skills": 1186,
+      "elapsed_seconds": 0.6895312259998718,
+      "peak_rss_bytes": 81170432,
+      "memory_peak": 72282112,
+      "memory_current": 51621888,
+      "memory_max": 201326592
+    },
+    {
+      "index": 2,
+      "rows": 1727,
+      "rows_with_skills": 1183,
+      "elapsed_seconds": 0.7310752959999718,
+      "peak_rss_bytes": 81518592,
+      "memory_peak": 72445952,
+      "memory_current": 51560448,
+      "memory_max": 201326592
+    },
+    {
+      "index": 3,
+      "rows": 1726,
+      "rows_with_skills": 1196,
+      "elapsed_seconds": 0.4652561789998799,
+      "peak_rss_bytes": 81969152,
+      "memory_peak": 72663040,
+      "memory_current": 51466240,
+      "memory_max": 201326592
+    }
+  ],
+  "all_pairs_match_hw3": true,
+  "top10_match_hw3": true,
+  "unique_pairs": 20635,
+  "baseline_unique_pairs": 20635,
+  "peak_rss_bytes": 66146304,
+  "memory_peak": 56778752,
+  "memory_current": 54960128,
+  "memory_max": 201326592
+}

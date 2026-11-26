@@ -1,0 +1,5 @@
+Initializing data directories: /data/disk1 /data/disk2 /data/disk3 /data/disk4 /data/disk5 /data/disk6
+Initializing log directory: /tmp/logs
+  mkdir -p /tmp/logs
+Starting: /usr/bin/rustfs  /data/disk1 /data/disk2 /data/disk3 /data/disk4 /data/disk5 /data/disk6
+[FATAL] Server runtime failed: local erasure endpoints must use distinct physical disks; detected shared devices [sde => /data/disk1, /data/disk2, /data/disk3, /data/disk4, /data/disk5, /data/disk6]. validation diagnostics: [path='/data/disk1', canonical='/data/disk1', st_dev='8:64', device_ids=[sde]; path='/data/disk2', canonical='/data/disk2', st_dev='8:64', device_ids=[sde]; path='/data/disk3', canonical='/data/disk3', st_dev='8:64', device_ids=[sde]; path='/data/disk4', canonical='/data/disk4', st_dev='8:64', device_ids=[sde]; path='/data/disk5', canonical='/data/disk5', st_dev='8:64', device_ids=[sde]; path='/data/disk6', canonical='/data/disk6', st_dev='8:64', device_ids=[sde]]. Set RUSTFS_UNSAFE_BYPASS_DISK_CHECK=true only for local testing or CI to bypass this safety check

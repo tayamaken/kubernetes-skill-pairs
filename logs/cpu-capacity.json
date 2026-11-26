@@ -1,0 +1,6 @@
+{
+  "allocatable_millicpu": 2000,
+  "existing_requests_millicpu": 950,
+  "low_request_millicpu": 950,
+  "free_after_low_millicpu": 100
+}

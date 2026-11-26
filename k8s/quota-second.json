@@ -1,0 +1,34 @@
+{
+  "apiVersion": "v1",
+  "kind": "Pod",
+  "metadata": {
+    "name": "quota-second",
+    "namespace": "hw5-quota"
+  },
+  "spec": {
+    "restartPolicy": "Never",
+    "terminationGracePeriodSeconds": 1,
+    "automountServiceAccountToken": false,
+    "containers": [
+      {
+        "name": "wait",
+        "image": "de-hw5-pairs:1",
+        "imagePullPolicy": "Never",
+        "command": [
+          "sleep",
+          "600"
+        ],
+        "resources": {
+          "requests": {
+            "cpu": "100m",
+            "memory": "16Mi"
+          },
+          "limits": {
+            "cpu": "100m",
+            "memory": "32Mi"
+          }
+        }
+      }
+    ]
+  }
+}

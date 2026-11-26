@@ -1,0 +1,13 @@
+{"mode": "local", "rows": 6907, "rows_with_skills": 4731, "elapsed_seconds": 2.2409798220000994, "all_pairs_match_hw3": true, "top10_match_hw3": true, "unique_pairs": 20635, "baseline_unique_pairs": 20635, "peak_rss_bytes": 31334400, "memory_peak": 21893120, "memory_current": 16662528, "memory_max": 268435456}
+skill_1,skill_2,vacancy_count
+java,spring framework,1966
+java,postgresql,1627
+postgresql,spring framework,1113
+java,sql,1078
+git,java,961
+java,spring boot,947
+java,kafka,884
+docker,java,642
+hibernate orm,java,637
+git,spring framework,636
+

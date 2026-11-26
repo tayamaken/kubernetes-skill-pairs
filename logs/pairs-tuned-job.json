@@ -1,0 +1,130 @@
+{
+  "apiVersion": "batch/v1",
+  "kind": "Job",
+  "metadata": {
+    "annotations": {
+      "kubectl.kubernetes.io/last-applied-configuration": "{\"apiVersion\":\"batch/v1\",\"kind\":\"Job\",\"metadata\":{\"annotations\":{},\"name\":\"pairs-tuned\",\"namespace\":\"de-hw5\"},\"spec\":{\"activeDeadlineSeconds\":600,\"backoffLimit\":0,\"template\":{\"spec\":{\"automountServiceAccountToken\":false,\"containers\":[{\"args\":[\"local\"],\"image\":\"de-hw5-pairs:1\",\"imagePullPolicy\":\"Never\",\"name\":\"pairs\",\"resources\":{\"limits\":{\"cpu\":\"1\",\"memory\":\"32Mi\"},\"requests\":{\"cpu\":\"100m\",\"memory\":\"32Mi\"}},\"volumeMounts\":[{\"mountPath\":\"/datasets\",\"name\":\"dataset\",\"readOnly\":true},{\"mountPath\":\"/json-input\",\"name\":\"json\",\"readOnly\":true}]}],\"restartPolicy\":\"Never\",\"volumes\":[{\"hostPath\":{\"path\":\"/datasets\",\"type\":\"Directory\"},\"name\":\"dataset\"},{\"hostPath\":{\"path\":\"/json-input\",\"type\":\"Directory\"},\"name\":\"json\"}]}}}}\n"
+    },
+    "creationTimestamp": "2026-11-26T16:29:33Z",
+    "generation": 1,
+    "labels": {
+      "batch.kubernetes.io/controller-uid": "99fbb9cf-0b41-407f-acff-89bc2dd7e064",
+      "batch.kubernetes.io/job-name": "pairs-tuned",
+      "controller-uid": "99fbb9cf-0b41-407f-acff-89bc2dd7e064",
+      "job-name": "pairs-tuned"
+    },
+    "name": "pairs-tuned",
+    "namespace": "de-hw5",
+    "resourceVersion": "1441",
+    "uid": "99fbb9cf-0b41-407f-acff-89bc2dd7e064"
+  },
+  "spec": {
+    "activeDeadlineSeconds": 600,
+    "backoffLimit": 0,
+    "completionMode": "NonIndexed",
+    "completions": 1,
+    "manualSelector": false,
+    "parallelism": 1,
+    "podReplacementPolicy": "TerminatingOrFailed",
+    "selector": {
+      "matchLabels": {
+        "batch.kubernetes.io/controller-uid": "99fbb9cf-0b41-407f-acff-89bc2dd7e064"
+      }
+    },
+    "suspend": false,
+    "template": {
+      "metadata": {
+        "labels": {
+          "batch.kubernetes.io/controller-uid": "99fbb9cf-0b41-407f-acff-89bc2dd7e064",
+          "batch.kubernetes.io/job-name": "pairs-tuned",
+          "controller-uid": "99fbb9cf-0b41-407f-acff-89bc2dd7e064",
+          "job-name": "pairs-tuned"
+        }
+      },
+      "spec": {
+        "automountServiceAccountToken": false,
+        "containers": [
+          {
+            "args": [
+              "local"
+            ],
+            "image": "de-hw5-pairs:1",
+            "imagePullPolicy": "Never",
+            "name": "pairs",
+            "resources": {
+              "limits": {
+                "cpu": "1",
+                "memory": "32Mi"
+              },
+              "requests": {
+                "cpu": "100m",
+                "memory": "32Mi"
+              }
+            },
+            "terminationMessagePath": "/dev/termination-log",
+            "terminationMessagePolicy": "File",
+            "volumeMounts": [
+              {
+                "mountPath": "/datasets",
+                "name": "dataset",
+                "readOnly": true
+              },
+              {
+                "mountPath": "/json-input",
+                "name": "json",
+                "readOnly": true
+              }
+            ]
+          }
+        ],
+        "dnsPolicy": "ClusterFirst",
+        "restartPolicy": "Never",
+        "schedulerName": "default-scheduler",
+        "securityContext": {},
+        "terminationGracePeriodSeconds": 30,
+        "volumes": [
+          {
+            "hostPath": {
+              "path": "/datasets",
+              "type": "Directory"
+            },
+            "name": "dataset"
+          },
+          {
+            "hostPath": {
+              "path": "/json-input",
+              "type": "Directory"
+            },
+            "name": "json"
+          }
+        ]
+      }
+    }
+  },
+  "status": {
+    "completionTime": "2026-11-26T16:29:39Z",
+    "conditions": [
+      {
+        "lastProbeTime": "2026-11-26T16:29:39Z",
+        "lastTransitionTime": "2026-11-26T16:29:39Z",
+        "message": "Reached expected number of succeeded pods",
+        "reason": "CompletionsReached",
+        "status": "True",
+        "type": "SuccessCriteriaMet"
+      },
+      {
+        "lastProbeTime": "2026-11-26T16:29:39Z",
+        "lastTransitionTime": "2026-11-26T16:29:39Z",
+        "message": "Reached expected number of succeeded pods",
+        "reason": "CompletionsReached",
+        "status": "True",
+        "type": "Complete"
+      }
+    ],
+    "ready": 0,
+    "startTime": "2026-11-26T16:29:33Z",
+    "succeeded": 1,
+    "terminating": 0,
+    "uncountedTerminatedPods": {}
+  }
+}

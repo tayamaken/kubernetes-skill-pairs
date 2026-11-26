@@ -1,0 +1,14 @@
+python : test_csv_partitions_preserve_multiline_records (test_pipeline.PairTests) ... ok
+строка:2 знак:707
++ ... ndent=2))"; python -m unittest discover -s tests -v *> logs/unit-test ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (test_csv_partit...irTests) ... ok:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+test_hw3_normalization (test_pipeline.PairTests) ... ok
+test_ties_are_lexicographic (test_pipeline.PairTests) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.002s
+
+OK

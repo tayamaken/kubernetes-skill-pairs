@@ -1,0 +1,148 @@
+docker : #0 building with "desktop-linux" instance using docker driver
+строка:2 знак:1
++ docker build -t de-hw5-pairs:1 . *> logs/01-image-build.log
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (#0 building wit...g docker driver:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile:
+#1 transferring dockerfile: 343B 0.1s done
+#1 DONE 0.3s
+
+#2 [internal] load metadata for docker.io/library/python:3.12.12-slim-bookworm
+#2 DONE 7.5s
+
+#3 [internal] load .dockerignore
+#3 transferring context:
+#3 transferring context: 95B 0.0s done
+#3 DONE 9.4s
+
+#4 [1/6] FROM docker.io/library/python:3.12.12-slim-bookworm@sha256:593bd06efe90efa80dc4eee3948be7c0fde4134606dd40d8dd8
+dbcade98e669c
+#4 resolve docker.io/library/python:3.12.12-slim-bookworm@sha256:593bd06efe90efa80dc4eee3948be7c0fde4134606dd40d8dd8dbc
+ade98e669c
+#4 resolve docker.io/library/python:3.12.12-slim-bookworm@sha256:593bd06efe90efa80dc4eee3948be7c0fde4134606dd40d8dd8dbc
+ade98e669c 0.2s done
+#4 sha256:593bd06efe90efa80dc4eee3948be7c0fde4134606dd40d8dd8dbcade98e669c 9.13kB / 9.13kB done
+#4 sha256:2986c55feb36e6cae00fa1fefb454283e4b33f35e75ff8bdd123b134130be301 1.75kB / 1.75kB done
+#4 sha256:9cb180cb36bd45dc786105b834d3cb5f3b1d69a6a63c79ca10fc64f108aa649a 5.68kB / 5.68kB done
+#4 sha256:84a2afebaf4de2e8eb885634a69abd0087b79c947c53fa4f0481235d6dfadc6c 0B / 28.24MB 0.2s
+#4 ...
+
+#5 [internal] load build context
+#5 transferring context: 555.27kB 0.4s done
+#5 DONE 0.6s
+
+#4 [1/6] FROM docker.io/library/python:3.12.12-slim-bookworm@sha256:593bd06efe90efa80dc4eee3948be7c0fde4134606dd40d8dd8
+dbcade98e669c
+#4 sha256:84a2afebaf4de2e8eb885634a69abd0087b79c947c53fa4f0481235d6dfadc6c 1.05MB / 28.24MB 5.3s
+#4 sha256:84a2afebaf4de2e8eb885634a69abd0087b79c947c53fa4f0481235d6dfadc6c 3.15MB / 28.24MB 6.7s
+#4 sha256:84a2afebaf4de2e8eb885634a69abd0087b79c947c53fa4f0481235d6dfadc6c 5.24MB / 28.24MB 8.4s
+#4 sha256:84a2afebaf4de2e8eb885634a69abd0087b79c947c53fa4f0481235d6dfadc6c 7.34MB / 28.24MB 10.2s
+#4 sha256:84a2afebaf4de2e8eb885634a69abd0087b79c947c53fa4f0481235d6dfadc6c 9.44MB / 28.24MB 11.6s
+#4 sha256:84a2afebaf4de2e8eb885634a69abd0087b79c947c53fa4f0481235d6dfadc6c 11.53MB / 28.24MB 13.3s
+#4 sha256:84a2afebaf4de2e8eb885634a69abd0087b79c947c53fa4f0481235d6dfadc6c 13.63MB / 28.24MB 15.3s
+#4 sha256:84a2afebaf4de2e8eb885634a69abd0087b79c947c53fa4f0481235d6dfadc6c 15.73MB / 28.24MB 17.6s
+#4 sha256:84a2afebaf4de2e8eb885634a69abd0087b79c947c53fa4f0481235d6dfadc6c 17.83MB / 28.24MB 19.6s
+#4 sha256:84a2afebaf4de2e8eb885634a69abd0087b79c947c53fa4f0481235d6dfadc6c 19.92MB / 28.24MB 22.4s
+#4 sha256:84a2afebaf4de2e8eb885634a69abd0087b79c947c53fa4f0481235d6dfadc6c 22.02MB / 28.24MB 24.1s
+#4 sha256:84a2afebaf4de2e8eb885634a69abd0087b79c947c53fa4f0481235d6dfadc6c 24.12MB / 28.24MB 25.9s
+#4 sha256:84a2afebaf4de2e8eb885634a69abd0087b79c947c53fa4f0481235d6dfadc6c 26.21MB / 28.24MB 27.5s
+#4 sha256:84a2afebaf4de2e8eb885634a69abd0087b79c947c53fa4f0481235d6dfadc6c 28.24MB / 28.24MB 28.3s
+#4 sha256:84a2afebaf4de2e8eb885634a69abd0087b79c947c53fa4f0481235d6dfadc6c 28.24MB / 28.24MB 28.5s done
+#4 sha256:2e8ff2a71e9573673dd17ca594722bd27eed7eb917debc0fb74ff9eb5d522ad1 0B / 3.52MB 28.8s
+#4 extracting sha256:84a2afebaf4de2e8eb885634a69abd0087b79c947c53fa4f0481235d6dfadc6c 0.1s
+#4 sha256:2e8ff2a71e9573673dd17ca594722bd27eed7eb917debc0fb74ff9eb5d522ad1 1.05MB / 3.52MB 30.2s
+#4 sha256:2e8ff2a71e9573673dd17ca594722bd27eed7eb917debc0fb74ff9eb5d522ad1 2.10MB / 3.52MB 31.5s
+#4 sha256:2e8ff2a71e9573673dd17ca594722bd27eed7eb917debc0fb74ff9eb5d522ad1 3.15MB / 3.52MB 32.1s
+#4 sha256:2e8ff2a71e9573673dd17ca594722bd27eed7eb917debc0fb74ff9eb5d522ad1 3.52MB / 3.52MB 32.5s
+#4 sha256:2e8ff2a71e9573673dd17ca594722bd27eed7eb917debc0fb74ff9eb5d522ad1 3.52MB / 3.52MB 32.7s done
+#4 sha256:f9f25941dc135427be9d16894ce71a921adff16e2d43060139ed05c33fcd668e 0B / 13.67MB 33.0s
+#4 sha256:f9f25941dc135427be9d16894ce71a921adff16e2d43060139ed05c33fcd668e 1.05MB / 13.67MB 34.3s
+#4 extracting sha256:84a2afebaf4de2e8eb885634a69abd0087b79c947c53fa4f0481235d6dfadc6c 5.6s
+#4 sha256:f9f25941dc135427be9d16894ce71a921adff16e2d43060139ed05c33fcd668e 2.10MB / 13.67MB 35.3s
+#4 sha256:f9f25941dc135427be9d16894ce71a921adff16e2d43060139ed05c33fcd668e 3.15MB / 13.67MB 36.0s
+#4 sha256:f9f25941dc135427be9d16894ce71a921adff16e2d43060139ed05c33fcd668e 4.19MB / 13.67MB 36.5s
+#4 sha256:f9f25941dc135427be9d16894ce71a921adff16e2d43060139ed05c33fcd668e 5.24MB / 13.67MB 37.0s
+#4 sha256:f9f25941dc135427be9d16894ce71a921adff16e2d43060139ed05c33fcd668e 6.29MB / 13.67MB 37.6s
+#4 sha256:f9f25941dc135427be9d16894ce71a921adff16e2d43060139ed05c33fcd668e 7.34MB / 13.67MB 38.3s
+#4 sha256:f9f25941dc135427be9d16894ce71a921adff16e2d43060139ed05c33fcd668e 8.39MB / 13.67MB 39.1s
+#4 extracting sha256:84a2afebaf4de2e8eb885634a69abd0087b79c947c53fa4f0481235d6dfadc6c 10.7s
+#4 extracting sha256:84a2afebaf4de2e8eb885634a69abd0087b79c947c53fa4f0481235d6dfadc6c 11.3s done
+#4 sha256:f9f25941dc135427be9d16894ce71a921adff16e2d43060139ed05c33fcd668e 9.44MB / 13.67MB 40.4s
+#4 sha256:f9f25941dc135427be9d16894ce71a921adff16e2d43060139ed05c33fcd668e 10.49MB / 13.67MB 40.5s
+#4 extracting sha256:2e8ff2a71e9573673dd17ca594722bd27eed7eb917debc0fb74ff9eb5d522ad1
+#4 extracting sha256:2e8ff2a71e9573673dd17ca594722bd27eed7eb917debc0fb74ff9eb5d522ad1 0.6s done
+#4 sha256:f9f25941dc135427be9d16894ce71a921adff16e2d43060139ed05c33fcd668e 11.53MB / 13.67MB 42.1s
+#4 sha256:f9f25941dc135427be9d16894ce71a921adff16e2d43060139ed05c33fcd668e 12.58MB / 13.67MB 42.5s
+#4 sha256:f9f25941dc135427be9d16894ce71a921adff16e2d43060139ed05c33fcd668e 13.67MB / 13.67MB 43.0s
+#4 extracting sha256:f9f25941dc135427be9d16894ce71a921adff16e2d43060139ed05c33fcd668e
+#4 sha256:f9f25941dc135427be9d16894ce71a921adff16e2d43060139ed05c33fcd668e 13.67MB / 13.67MB 43.1s done
+#4 sha256:dbeb2af0e7bd53c2dff6896f9bde583874dc48fbb85d8cda0e9040dec5424ca8 0B / 249B 43.3s
+#4 sha256:dbeb2af0e7bd53c2dff6896f9bde583874dc48fbb85d8cda0e9040dec5424ca8 249B / 249B 43.7s
+#4 sha256:dbeb2af0e7bd53c2dff6896f9bde583874dc48fbb85d8cda0e9040dec5424ca8 249B / 249B 43.8s done
+#4 extracting sha256:f9f25941dc135427be9d16894ce71a921adff16e2d43060139ed05c33fcd668e 4.5s done
+#4 extracting sha256:dbeb2af0e7bd53c2dff6896f9bde583874dc48fbb85d8cda0e9040dec5424ca8
+#4 extracting sha256:dbeb2af0e7bd53c2dff6896f9bde583874dc48fbb85d8cda0e9040dec5424ca8 done
+#4 DONE 49.0s
+
+#6 [2/6] WORKDIR /app
+#6 DONE 2.7s
+
+#7 [3/6] COPY requirements.txt .
+#7 DONE 0.3s
+
+#8 [4/6] RUN pip install --no-cache-dir -r requirements.txt
+#8 12.92 Collecting boto3==1.42.1 (from -r requirements.txt (line 1))
+#8 13.95   Downloading boto3-1.42.1-py3-none-any.whl.metadata (6.8 kB)
+#8 16.80 Collecting botocore<1.43.0,>=1.42.0 (from boto3==1.42.1->-r requirements.txt (line 1))
+#8 17.19   Downloading botocore-1.42.97-py3-none-any.whl.metadata (5.9 kB)
+#8 18.55 Collecting jmespath<2.0.0,>=0.7.1 (from boto3==1.42.1->-r requirements.txt (line 1))
+#8 19.80   Downloading jmespath-1.1.0-py3-none-any.whl.metadata (7.6 kB)
+#8 21.27 Collecting s3transfer<0.17.0,>=0.16.0 (from boto3==1.42.1->-r requirements.txt (line 1))
+#8 21.44   Downloading s3transfer-0.16.1-py3-none-any.whl.metadata (1.7 kB)
+#8 21.69 Collecting python-dateutil<3.0.0,>=2.1 (from botocore<1.43.0,>=1.42.0->boto3==1.42.1->-r requirements.txt (lin
+e 1))
+#8 22.16   Downloading python_dateutil-2.9.0.post0-py2.py3-none-any.whl.metadata (8.4 kB)
+#8 23.52 Collecting urllib3!=2.2.0,<3,>=1.25.4 (from botocore<1.43.0,>=1.42.0->boto3==1.42.1->-r requirements.txt (line
+ 1))
+#8 23.61   Downloading urllib3-2.8.0-py3-none-any.whl.metadata (7.4 kB)
+#8 25.87 Collecting six>=1.5 (from python-dateutil<3.0.0,>=2.1->botocore<1.43.0,>=1.42.0->boto3==1.42.1->-r requirement
+s.txt (line 1))
+#8 26.25   Downloading six-1.17.0-py2.py3-none-any.whl.metadata (1.7 kB)
+#8 26.94 Downloading boto3-1.42.1-py3-none-any.whl (140 kB)
+#8 31.76 Downloading botocore-1.42.97-py3-none-any.whl (15.0 MB)
+#8 65.62    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 15.0/15.0 MB 493.0 kB/s eta 0:00:00
+#8 65.72 Downloading jmespath-1.1.0-py3-none-any.whl (20 kB)
+#8 65.80 Downloading s3transfer-0.16.1-py3-none-any.whl (86 kB)
+#8 65.95 Downloading python_dateutil-2.9.0.post0-py2.py3-none-any.whl (229 kB)
+#8 66.46 Downloading urllib3-2.8.0-py3-none-any.whl (135 kB)
+#8 66.89 Downloading six-1.17.0-py2.py3-none-any.whl (11 kB)
+#8 67.18 Installing collected packages: urllib3, six, jmespath, python-dateutil, botocore, s3transfer, boto3
+#8 70.48 Successfully installed boto3-1.42.1 botocore-1.42.97 jmespath-1.1.0 python-dateutil-2.9.0.post0 s3transfer-0.1
+6.1 six-1.17.0 urllib3-2.8.0
+#8 70.48 WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the sy
+stem package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: 
+https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppres
+s this warning.
+#8 71.25 
+#8 71.25 [notice] A new release of pip is available: 25.0.1 -> 26.3
+#8 71.25 [notice] To update, run: pip install --upgrade pip
+#8 DONE 72.1s
+
+#9 [5/6] COPY src/ ./src/
+#9 DONE 0.2s
+
+#10 [6/6] COPY baseline/ ./baseline/
+#10 DONE 0.3s
+
+#11 exporting to image
+#11 exporting layers
+#11 exporting layers 1.0s done
+#11 writing image sha256:41d891b1d653cfd035cc1489ec1a565fa672a089c629afc244f2b560cb507da7 0.0s done
+#11 naming to docker.io/library/de-hw5-pairs:1 0.0s done
+#11 DONE 1.2s
+
+View build details: docker-desktop://dashboard/build/desktop-linux/desktop-linux/1ne4xwtg935rmx0y8qnn7ivjl

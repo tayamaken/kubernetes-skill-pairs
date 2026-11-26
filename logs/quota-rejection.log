@@ -1,0 +1,1 @@
+Error from server (Forbidden): error when creating "D:\\ITMO\\DataEng\\kubernetes-skill-pairs\\k8s\\quota-second.json": pods "quota-second" is forbidden: exceeded quota: cpu-budget, requested: requests.cpu=100m, used: requests.cpu=100m, limited: requests.cpu=150m

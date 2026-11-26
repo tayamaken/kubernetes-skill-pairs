@@ -1,0 +1,18 @@
+{
+  "homework": 3,
+  "variant": "Java developer",
+  "source_repository": "https://github.com/tayamaken/java-vacancy-analysis",
+  "source_commit": "73986b73a290f707e620cc777d8cb127bb606c39",
+  "baseline_source": "results/mapreduce/skill_pairs.csv",
+  "algorithm_source": "src/mapreduce_chunked.py",
+  "dataset_relative_path": "data/java_vacancies.csv",
+  "source_object": "s3://hh-lake/java_developer_csv/java_vacancies.csv",
+  "dataset_bytes": 25775271,
+  "dataset_rows": 6907,
+  "rows_with_skills": 4731,
+  "unique_pairs": 20635,
+  "normalization": "split semicolon; strip; casefold; deduplicate within vacancy; sort",
+  "sort_order": "frequency descending; pair lexicographically ascending",
+  "baseline_sha256": "939774ba3609a093ee33edb348e2528414206c801f38dcb46d2d561e7e1b7847",
+  "dataset_sha256": "6e99490766a6adb54b6c5c88412f2f2cb96511a11ffe73b78fe42c6822193331"
+}
